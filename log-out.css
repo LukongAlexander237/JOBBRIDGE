@@ -1,0 +1,48 @@
+Body {
+    Font-family: Arial, sans-serif;
+    Background-color: #f0f0f0;
+}
+
+.logout-container {
+    Width: 300px;
+    Margin: 50px auto;
+    Padding: 20px;
+    Background-color: #fff;
+    Border: 1px solid #ddd;
+    Border-radius: 10px;
+    Box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.logout-container h2 {
+    Text-align: center;
+}
+
+.logout-container p {
+    Margin-bottom: 20px;
+}
+
+.logout-btn {
+    Background-color: #4CAF50;
+    Color: #fff;
+    Padding: 10px 20px;
+    Border: none;
+    Border-radius: 5px;
+    Cursor: pointer;
+}
+
+.logout-btn:hover {
+    Background-color: #3e8e41;
+}
+
+.cancel-btn {
+    Background-color: #ccc;
+    Color: #333;
+    Padding: 10px 20px;
+    Border: none;
+    Border-radius: 5px;
+    Cursor: pointer;
+}
+
+.cancel-btn:hover {
+    Background-color: #aaa;
+}

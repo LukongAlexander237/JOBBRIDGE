@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(241, 245, 244);
+}
+h1{
+    color: rgb(12, 12, 12);
+    text-align: center;
+    font-size: 50px;
+}
+.job-list{
+    color: black;
+    font-size: 20px;
+}
+header{
+    height: 3cm;
+    width: 100%;
+    border: 4px solid black;
+    background-color: rgb(12, 12, 12);
+
+}

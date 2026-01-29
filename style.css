@@ -1,0 +1,59 @@
+/* styles.css */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: auto;
+    margin-left: 13cm;
+  }
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  .contact-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+  }
+  
+h1 {
+    color: #ff6b6b; /* Match orange title color */
+    text-align: center;
+  }
+  
+  .contact-form {
+    max-width: 400px;
+   
+
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    width: calc(100% - 20px);
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 5px;
+  }
+  
+  .contact-form button {
+    background-color: #4da8da; /* Match button color */
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    margin-left: 5cm;
+  }
+  
+  .contact-form button:hover {
+    background-color: #4095c6; /* Slightly darker hover effect */
+  }
+  

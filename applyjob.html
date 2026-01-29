@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> apply</title>
+        <link rel="stylesheet" href="apply.css">
+    </head>
+    <body>
+        
+        <div class="sidebar">
+            <h1 class="logo">JOBBRIDGE</h1>
+            </div>
+
+        <header id="header" >
+            <div id="logn">
+                  <nav>
+                    <ul>
+                      <li><a class="active" href="dashboard.html">Dashboard</a></li>
+                      <li><a href="about.html">About</a></li>
+                    <li><a href="post.html">Post-Jobs</a></li>
+                      <li><a href="Contact.html">Contact</a></li>
+                    </ul>
+                    <i class="bi bi-list mobile-nav-toggle"></i>
+                  </nav>
+             </div>
+            
+              </header>
+              <form action="">
+              <h1>Apply for the Job</h1>
+              <div>
+              <input id="inputt" type="text" placeholder="Your Name">
+           
+              <input type="text" placeholder="Your Email">
+            </div> <br>
+            <div>
+                <input id="inputt" type="txt" placeholder="Portfolio website">
+                <input id="put" type="file" placeholder="Chose File">
+            </div>
+            <div id="textt">
+                <textarea id="Mytext" placeholder="Type your text here" ></textarea>
+            </div> <br>
+            
+            <button action="Submit"> Apply Now </button>
+        </form>
+    </body>
+
+    <style>
+      header{
+    height: 4cm;
+    width: 100%;
+    background-color: rgb(170, 241, 54);
+    margin-left: 0px;
+}
+nav{
+     
+    margin-left: 12cm;
+    text-decoration: none;
+}
+ ul{
+     list-style: none;
+     float: left;
+     position: relative;
+     display: flex;
+     text-decoration: none;
+ }
+ li{
+   margin: 5px;
+   border-left: 15cm;
+   font-size: 35px;
+   
+ }
+ .navbar li {
+   position: relative;
+   padding: 7 0 10 28px;
+   
+ }
+ h1{
+    text-align: center;
+ }
+ #inputt{
+    height: 1cm;
+    width: 7cm;
+    border-radius: 6px;
+    margin-left: 9cm;
+    background-color: rgb(214, 243, 220);
+ }
+ input{
+    height: 1cm;
+    width: 7cm;
+    border-radius: 6px;
+    background-color: rgb(214, 243, 220);
+ }
+ #put{
+    height: 1cm;
+    width: 7cm;
+    border-radius: 6px;
+    background-color: rgb(214, 243, 220);
+ }
+ #Mytext{
+    margin-left: 8cm;
+    height: 200px;
+    width: 500px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+ }
+ #textt{
+    margin-left: 0cm;
+    height: 0cm;
+    width: 7cm;
+    position: relative;
+    top: 1cm;
+    left: 0cm
+ }
+ .sidebar {
+    width: 10%;
+    height: 84%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 5rem;
+    background-color: rgb(61, 8, 207);
+    position: fixed;
+    left: 0;
+}
+.logo{
+  color: brown;
+}
+button{
+    width: 8cm;
+    height: 0.7cm;
+    margin-left: 14cm;
+    margin-top: 6.7cm;
+    background-color: blue;
+}
+    </style>
+</html>

@@ -1,0 +1,357 @@
+/*--------------------------------------------------------------
+# HOME
+--------------------------------------------------------------*/
+
+h1{
+    font-family: "Raleway", sans-serif;
+    color: rgb(201, 61, 36);
+    text-align: center;
+     }
+     h2{
+         text-align: center;
+         font-size: 43px;
+         color: rgb(20, 16, 16);
+     }
+    
+     h1{
+      font-size: 55px;
+      text-align: center;
+     }
+     #abou{
+         
+         color: rgb(241, 241, 241);
+         text-align: center;
+         border-radius: 2px;
+         text-decoration: none;
+     }
+     #button1{
+          color: black;
+          background-color: rgb(177, 177, 209);
+          border-radius: 8px;
+          height: 35px;
+          width: 110px;
+          font-size: 25px; 
+    }
+    #logsign{
+      margin-top: 0cm;
+    }
+    #button1 a{
+      text-decoration: none;
+    }
+    #button1:hover{
+      background-color: #34b7a7;
+      color: #ed3c0d;
+      border-color: #2f6f4f;
+      transition: 1ms ease-in-out;
+      text-decoration: none;
+    }
+    #button2{
+      color: black;
+      background-color: rgb(72, 72, 194);
+      border-radius: 8px;
+      height: 70px;
+      width: 150px;
+      margin-left: 15cm;
+      font-size: 25px;
+      text-decoration: none;
+    }
+  
+  #header {
+    background: rgb(248, 247, 247);
+    box-shadow: 0px 0px 25px 0 rgba(0, 0, 0, 0.08);
+    z-index: 997;
+    padding: 15px 10px;
+    height: 4cm;
+  }
+  #logn{
+    margin-right: 1cm;
+    font-size: 34px;
+    margin-bottom: 0.00001cm;
+    text-align: right;
+  }
+  #log{
+      text-align: left;
+      font-size: 12px;
+      color: rgb(22, 223, 15);
+      margin: 20 10 5 7px;
+  }
+  
+ nav{
+     
+     margin-left: 12cm;
+
+ }
+  ul{
+      list-style: none;
+      float: left;
+      position: relative;
+      display: flex;
+      
+  }
+  li{
+    margin: 5px;
+    border-left: 15cm;
+    font-size: 35px;
+    color: #070707;
+  }
+  li :hover{
+    color: #2f6f4f;
+  }
+  li a{
+    text-decoration: none;
+    color: white;
+  }
+  .navbar li {
+    position: relative;
+    padding: 7 0 10 28px;
+    
+  }
+  #sect{
+      height: 12cm;
+      width: default;
+      background-color: #c8d6cf;
+    
+  }
+
+  .search-bar {
+    width: 50%;
+    margin: 20px auto;
+    position: relative;
+    }
+    
+    .search-bar input[type="text"] {
+      background-color: #ededf0;
+    width: 100%;
+    height: 10px;
+    padding: 10px;
+    border: 2px solid #201f1f;
+    border-radius: 10px;
+    }
+    
+    .search-bar button {
+    position: absolute;
+    top: 7px;
+    right: 0;
+    height: 20px;
+    width: 45px;
+    background-color: #4cf062;
+    color: #e70e2b;
+    border: none;
+    border-radius: 5px 5px 5px 5px;
+    cursor: pointer;
+    }
+    
+    .search-bar button i {
+    font-size: 20px;
+    }
+    
+
+#foot{
+    border-bottom: 24px;
+    text-align: center;
+    color: black;
+    background-color: rgb(236, 236, 232);
+    height: 2cm;
+    width: 100%;
+}
+#own{ text-align: center;
+}
+
+    /*--------------------------------------------------------------
+# about
+--------------------------------------------------------------*/
+
+#abot{
+    height: 3000px;
+    width: 5cm;
+    background-color: #4cf062;
+    color: #a4a8a4;
+    }
+
+#line{
+  line-height: 70px;
+  color: #111010;
+  text-align: center;
+  background-color: #629177;
+  font-weight: bold;
+  font-size: 50px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#logo{
+  margin-left: 0.6cm;
+  color: #cbdad7;
+  text-align: left;
+  font-size: 25px;
+ }
+/*--------------------------------------------------------------
+# Contact
+--------------------------------------------------------------*/
+.contact .info {
+    width: 100%;
+    background: rgb(184, 27, 27);
+  }
+  
+  .contact .info i {
+    font-size: 20px;
+    color: #dbd7d5;
+    float: left;
+    width: 44px;
+    height: 44px;
+    background: #effbf9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .contact .info h4 {
+    padding: 0 0 0 60px;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #222222;
+  }
+  
+  .contact .info p {
+    padding: 0 0 0 60px;
+    margin-bottom: 0;
+    font-size: 14px;
+    color: #362168;
+  }
+  
+  .contact .info .email,
+  .contact .info .phone {
+    margin-top: 40px;
+  }
+  
+  .contact .info .email:hover i,
+  .contact .info .address:hover i,
+  .contact .info .phone:hover i {
+    background: #34b7a7;
+    color: #fff;
+  }
+  
+  .contact .php-email-form {
+    width: 100%;
+    background: #fff;
+  }
+  
+  .contact .php-email-form .form-group {
+    padding-bottom: 8px;
+  }
+  
+  .contact .php-email-form .error-message {
+    display: none;
+    color: #fff;
+    background: #ed3c0d;
+    text-align: center;
+    padding: 15px;
+    font-weight: 600;
+  }
+  
+  .contact .php-email-form .sent-message {
+    display: none;
+    color: #fff;
+    background: #18d26e;
+    text-align: center;
+    padding: 15px;
+    font-weight: 600;
+  }
+  
+  .contact .php-email-form .loading {
+    display: none;
+    background: #fff;
+    text-align: center;
+    padding: 15px;
+  }
+  
+  .contact .php-email-form .loading:before {
+    content: "";
+    display: inline-block;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    margin: 0 10px -6px 0;
+    border: 3px solid #18d26e;
+    border-top-color: #eee;
+    animation: animate-loading 1s linear infinite;
+  }
+  
+  .contact .php-email-form input,
+  .contact .php-email-form textarea {
+    border-radius: 4px;
+    box-shadow: none;
+    font-size: 14px;
+  }
+  
+  .contact .php-email-form input:focus,
+  .contact .php-email-form textarea:focus {
+    border-color: #34b7a7;
+  }
+  
+  .contact .php-email-form input {
+    height: 44px;
+  }
+  
+  .contact .php-email-form textarea {
+    padding: 10px 12px;
+  }
+  
+  .contact .php-email-form button[type=submit] {
+    background: #34b7a7;
+    border: 0;
+    padding: 10px 30px 12px 30px;
+    color: #fff;
+    transition: 0.4s;
+    border-radius: 50px;
+  }
+  
+  .contact .php-email-form button[type=submit]:hover {
+    background: #3dc87c;
+  }
+  
+  @keyframes animate-loading {
+    0% {
+      transform: rotate(0deg);
+    }
+  
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+p{ font-size: 20px;
+}
+#fill{
+  color: #18d26e;
+  height: 100px;
+  border: 3px solid black;
+  height: 250px;
+  text-align: center;
+  background-color: #7c496b;
+  margin-left: 5cm;
+ }
+  #section1{
+    line-height: 0.58cm;
+    border: 1px solid black;
+    height: 270px;
+    width: 500px;
+    text-align: center;
+  }
+  #section2{
+    line-height: 1cm;
+    width: 50%;
+    margin: 20 20 60 20%;
+  }
+ #maind{
+  background-color: #3dc87c;
+ }
+ #country{
+  color: #070707;
+  background-color: #d9d6e0;
+  height: 25px;
+  width: 2cm;
+  text-align: center;
+}
+ 
